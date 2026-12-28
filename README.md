@@ -2,9 +2,9 @@
 
 常驻剪贴板 - LSPosed / Xposed 模块
 
-包名：com.noor.clipfloat
+包名：io.github.ereeeer.clipfloat
 
-下载：https://github.com/ereeeer/clipboard-float/releases/tag/v1.29
+下载：https://github.com/ereeeer/clipboard-float/releases/tag/v1.32
 
 ## 赞赏
 
